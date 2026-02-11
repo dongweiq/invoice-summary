@@ -1,0 +1,24 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+venv/
+ENV/
+.venv/
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# Output
+报销材料/
+.temp_extract/
+*.xlsx
+
+# OS
+.DS_Store
+Thumbs.db
